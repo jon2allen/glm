@@ -104,6 +104,34 @@ A full telemetry manifest cataloging **72 per-second TPS traces** is available i
 | **`hf1_glm52` (Afternoon)** | Reasoning (`<think>` enabled) | 0.7s | 14.27 TPS | 13.78 TPS | 2,755 (2.1k think) |
 | **`mistral_glm52` (Optimized)** | Direct Generation | **0.0s** | **44.26 TPS** | **44.26 TPS** | 1,018 |
 
+### English Translation Provenance Audit
+
+All 71 English translations across the eight runs (mistral_1, mistral_glm52, hf1_glm52) were compared against canonical published translators of Du Fu (Bynner, Hawkes, Watson, Seth, Waley) and the dominant online source (chinese-poems.com). **Finding: no verbatim or near-verbatim reproduction of any single published translation.** Every English section is a fresh literal rendering that shares vocabulary with published versions (as expected for literal translation of classical Chinese), but no full poem matches any one named translator.
+
+**Run-to-run variation is the strongest signal.** A memorized text would be identical across runs; the model drifts on every poem. For 春望 (Spring Prospect) alone:
+
+| Run | Opening line | "flowers..." line |
+| :--- | :--- | :--- |
+| mistral_1 (night) | "The state is broken, hills and rivers remain" | "flowers shed tears" |
+| mistral_glm52 (night) | "The state is shattered, but the mountains and rivers remain" | "flowers bring forth tears" |
+| mistral_glm52 (morning) | "The state is shattered, but the mountains and trees grow thick" | "flowers draw tears" |
+| mistral_glm52 (afternoon) | "The state is shattered, but mountains and rivers remain" | "flowers draw tears" |
+
+**Distinctive canonical "fingerprints" are absent.** Each major translator has a recognizable tell; none appear:
+
+| Translator | Distinctive tell | Representative model output |
+| :--- | :--- | :--- |
+| Bynner (*The Jade Mountain*) | "The country is broken, though hills and rivers remain"; "birds alarm the heart"; "Beacon fires join three months" | "The state is shattered... birds startle the heart... The beacon fires have burned for three months" — differs |
+| Hawkes (*A Little Primer of Tu Fu*) | "The state may fall, but the hills and streams remain" | differs |
+| Watson (*The Columbia Book of Chinese Poetry*) | terse, compressed ("Swift wind, heaven high, an ape's cry of grief") | full sentences ("The wind is swift, the sky is high, the apes wail in sorrow") — differs |
+| Seth (*Three Chinese Poets*) | rhyming metrical ("The state lies ruined; hills and streams survive") | no rhyme anywhere — differs |
+
+**Partial line overlaps are coincidental, not copying.** Two glm52 runs produce "Feeling the times, flowers draw tears," identical to Bynner's first couplet, but Bynner's surrounding lines ("birds alarm the heart", "Beacon fires join three months", "I scratch my head") all differ from the model's ("birds startle the heart", "The beacon fires have burned for three months", "I scratch my white hair"). This is convergence on the most literal reading of 感时花溅泪, not reproduction. The same holds for 绝句 ("Two golden orioles sing in the green willows" is close to chinese-poems.com but diverges in every subsequent line).
+
+**Reasoning-mode traces confirm on-the-fly composition.** The hf1_glm52 files contain a visible chain-of-thought block before the poem, explicitly drafting and rejecting translation choices before emitting the final three sections.
+
+**Scope and caveat.** This audit checked the most anthologized translators (Bynner, Hawkes, Watson, Seth, Waley) plus chinese-poems.com. It did not exhaustively check every academic translator (e.g., Stephen Owen, McCraw). The run-to-run drift and the absence of any single translator's fingerprint across a full poem make verbatim copying very unlikely, but a line-level overlap with a less-canonical source cannot be fully ruled out without checking every published Du Fu translation.
+
 ### Shakespeare Sonnet Suite (`Shakespeare/`)
 ChatDSL automation scripts (`generate_shakespeare_sonnets.chatdsl`) for long-form Early Modern English generation benchmarks.
 
