@@ -1,0 +1,76 @@
+<think>1.  **Analyze the Request:**
+    *   Target: Poem 10 of Du Fu.
+    *   Format: Chinese original, Pinyin romanization, English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   I need another famous Du Fu poem.
+    *   Poems already used:
+        1. 春望
+        2. 望岳
+        3. 春夜喜雨
+        4. 登高
+        5. 蜀相
+        6. 闻官军收河南河北
+        7. 绝句 (两个黄鹂鸣翠柳)
+        8. 登岳阳楼
+        9. 月夜
+    *   Good candidates for Poem 10:
+        *   旅夜书怀
+        *   茅屋为秋风所破歌
+        *   赠卫八处士
+        *   佳人
+        *   江畔独步寻花
+        *   望岳 (Wangyue - no, used)
+        *   石壕吏
+    *   Let's go with "旅夜书怀" (Thoughts Written while Traveling at Night). It's a classic, well-known, and fits the standard format perfectly.
+
+3.  **Draft the Content:**
+    *   *Chinese Original:*
+        细草微风岸，危樯独夜舟。
+        星垂平野阔，月涌大江流。
+        名岂文章著，官应老病休。
+        飘飘何所似，天地一沙鸥。
+    *   *Pinyin:*
+        Xì cǎo wēi fēng àn, wēi qiáng dú yè zhōu.
+        Xīng chuí píng yě kuò, yuè yǒng dà jiāng liú.
+        Míng qǐ wén zhāng zhù, guān yīng lǎo bìng xiū.
+        Piāo piāo hé suǒ shì, tiān dì yī shā ōu.
+    *   *English Translation:*
+        (Need a good, standard translation)
+        Fine grass, a bank with a gentle breeze,
+        A tall mast, a lone boat in the night.
+        Stars hang low over the vast plain,
+        The moon surges as the great river flows.
+        Will my fame rest on my writings?
+        My official career should end in old age and illness.
+        Drifting, what am I like?
+        A single seagull between heaven and earth.
+
+4.  **Review against Constraints:**
+    *   Chinese text correct? Yes.
+    *   Pinyin correct? Yes. (Xì cǎo wēi fēng àn, wēi qiáng dú yè zhōu. / Xīng chuí píng yě kuò, yuè yǒng dà jiāng liú. / Míng qǐ wén zhāng zhù, guān yīng lǎo bìng xiū. / Piāo piāo hé suǒ shì, tiān dì yī shā ōu.)
+    *   English translation provided? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Only three sections? Yes.
+
+5.  **Final Output Generation:** (Assemble the drafted parts)</think>
+
+细草微风岸，危樯独夜舟。
+星垂平野阔，月涌大江流。
+名岂文章著，官应老病休。
+飘飘何所似，天地一沙鸥。
+
+Xì cǎo wēi fēng àn, wēi qiáng dú yè zhōu.
+Xīng chuí píng yě kuò, yuè yǒng dà jiāng liú.
+Míng qǐ wén zhāng zhù, guān yīng lǎo bìng xiū.
+Piāo piāo hé suǒ shì, tiān dì yī shā ōu.
+
+Fine grass, a bank with a gentle breeze,
+A tall mast, a lone boat in the night.
+Stars hang low over the vast plain,
+The moon surges as the great river flows.
+Will my fame rest merely on my writings?
+My official career should end in old age and illness.
+Drifting, what am I like?
+A lone seagull between heaven and earth.

@@ -1,0 +1,62 @@
+<think>1.  **Analyze the Request:**
+    *   Author: Du Fu (杜甫)
+    *   Poem number: 6
+    *   Output requirements: 1) Chinese original, 2) Pinyin romanization, 3) English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem 1: 春望
+    *   Poem 2: 望岳
+    *   Poem 3: 春夜喜雨
+    *   Poem 4: 登高
+    *   Poem 5: 蜀相
+    *   Poem 6: Let's choose another famous one. "绝句" (两个黄鹂鸣翠柳) or "月夜" (今夜鄜州月) or "客至" (舍南舍北皆春水) or "闻官军收河南河北" (剑外忽传收蓟北). Let's go with "闻官军收河南河北" as it's one of his most celebrated "fast" poems (his "happy poem").
+
+3.  **Draft the Poem (闻官军收河南河北):**
+    *   *Chinese:*
+        剑外忽传收蓟北，初闻涕泪满衣裳。
+        却看妻子愁何在，漫卷诗书喜欲狂。
+        白日放歌须纵酒，青春作伴好还乡。
+        即从巴峡穿巫峡，便下襄阳向洛阳。
+    *   *Pinyin:*
+        Jiàn wài hū chuán shōu Jì běi, chū wén tì lèi mǎn yī shang.
+        Què kàn qī zǐ chóu hé zài, màn juǎn shī shū xǐ yù kuáng.
+        Bái rì fàng gē xū zòng jiǔ, qīng chūn zuò bàn hǎo huán xiāng.
+        Jí cóng Bā xiá chuān Wū xiá, biàn xià Xiāng yáng xiàng Luò yáng.
+    *   *English Translation:*
+        News from beyond the sword gate suddenly says Jibei is recaptured,
+        At first hearing, tears soak my clothes.
+        I look at my wife and children, where is their sorrow?
+        I wildly roll up my poems and books, mad with joy.
+        In the bright sun I must sing loudly and drink freely,
+        With spring as my companion, it is a good time to return home.
+        We will sail from Ba Gorge through Wu Gorge,
+        Then down to Xiangyang and head toward Luoyang.
+
+4.  **Review against Constraints:**
+    *   Chinese text? Yes.
+    *   Pinyin? Yes.
+    *   English translation? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Only the poem in three sections? Yes.
+
+5.  **Final Polish:** Ensure formatting matches previous outputs exactly.</think>
+
+剑外忽传收蓟北，初闻涕泪满衣裳。
+却看妻子愁何在，漫卷诗书喜欲狂。
+白日放歌须纵酒，青春作伴好还乡。
+即从巴峡穿巫峡，便下襄阳向洛阳。
+
+Jiàn wài hū chuán shōu Jì běi, chū wén tì lèi mǎn yī shang.
+Què kàn qī zǐ chóu hé zài, màn juǎn shī shū xǐ yù kuáng.
+Bái rì fàng gē xū zòng jiǔ, qīng chūn zuò bàn hǎo huán xiāng.
+Jí cóng Bā xiá chuān Wū xiá, biàn xià Xiāng yáng xiàng Luò yáng.
+
+News from beyond the Sword Gate suddenly says Jibei is recaptured,
+At first hearing, tears soak my clothes.
+I look at my wife and children, where is their sorrow?
+I wildly roll up my poems and books, mad with joy.
+In the bright sun I must sing loudly and drink freely,
+With spring as my companion, it is a good time to return home.
+We will sail from Ba Gorge through Wu Gorge,
+Then down to Xiangyang and head toward Luoyang.

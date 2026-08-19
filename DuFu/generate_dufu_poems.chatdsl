@@ -1,0 +1,108 @@
+# ============================================================
+# DuFu Poem Generation Script
+# Model: configurable via script variable (default: mistral_glm52)
+# Generates 10 poems of Du Fu with Chinese, English, and Pinyin
+# No exegesis - just the poems
+# Measures TPS performance for the entire run
+# Output files are prefixed with model name and run ID for comparison
+# ============================================================
+
+# --- Set Model Variable (change this to compare different models) ---
+set model_name = "mistral_glm52"
+/run_unsafe
+# --- Generate Unique Run ID (datetime stamp via Python) ---
+/run python3 -c 'import datetime; print(datetime.datetime.now().strftime("%Y%m%d_%H%M%S"))'
+# /run "python3 -c 'import datetime; print(datetime.datetime.now().strftime(\"%Y%m%d_%H%M%S\"))'" 
+
+set run_id = "${RUN_COMPLETION}"
+# --- Enable Streaming ---
+/stream on
+
+# --- Enable Performance Tracing ---
+/trace tps on
+/trace tpsperf on
+
+# --- Set Model ---
+/model ${model_name}
+
+# --- Set System Prompt ---
+/system "You are a classical Chinese poetry expert. You generate authentic poems by Du Fu (杜甫). For each poem, provide: 1) The original Chinese text, 2) Pinyin romanization, 3) English translation. Do NOT provide any exegesis, commentary, or explanation. Output only the poem in three sections."
+
+# --- Poem 1 ---
+/multiline
+Generate Poem 1 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_01.txt
+wait 2
+
+# --- Poem 2 ---
+/multiline
+Generate Poem 2 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_02.txt
+wait 2
+
+# --- Poem 3 ---
+/multiline
+Generate Poem 3 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_03.txt
+wait 2
+
+# --- Poem 4 ---
+/multiline
+Generate Poem 4 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_04.txt
+wait 2
+
+# --- Poem 5 ---
+/multiline
+Generate Poem 5 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_05.txt
+wait 2
+
+# --- Poem 6 ---
+/multiline
+Generate Poem 6 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_06.txt
+wait 2
+
+# --- Poem 7 ---
+/multiline
+Generate Poem 7 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_07.txt
+wait 2
+
+# --- Poem 8 ---
+/multiline
+Generate Poem 8 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_08.txt
+wait 2
+
+# --- Poem 9 ---
+/multiline
+Generate Poem 9 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_09.txt
+wait 2
+
+# --- Poem 10 ---
+/multiline
+Generate Poem 10 of Du Fu. Provide the Chinese original, Pinyin, and English translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_poem_10.txt
+wait 2
+
+# --- Save Performance Report ---
+/save ${model_name}_${run_id}_tps_report.txt
+
+# --- Disable Tracing ---
+/trace tps off
+/trace tpsperf off
+
+/echo "DuFu poem generation complete. Run ID: ${run_id}. 10 poems saved with prefix ${model_name}_${run_id}. TPS report saved to ${model_name}_${run_id}_tps_report.txt"

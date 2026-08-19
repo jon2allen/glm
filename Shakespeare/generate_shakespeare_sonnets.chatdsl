@@ -1,0 +1,105 @@
+# ============================================================
+# Shakespeare Sonnet Generation Script
+# Model: configurable via script variable (default: mistral_1)
+# Generates 10 Shakespeare sonnets with Chinese translation and Pinyin
+# No exegesis - just the sonnets
+# Measures TPS performance for the entire run
+# Output files are prefixed with model name and run ID for comparison
+# ============================================================
+
+# --- Set Model Variable (change this to compare different models) ---
+set model_name = "mistral_1"
+/run_unsafe
+# --- Generate Unique Run ID (datetime stamp via Python) ---
+/run python3 -c 'import datetime; print(datetime.datetime.now().strftime("%Y%m%d_%H%M%S"))'
+
+set run_id = "${RUN_COMPLETION}"
+
+# --- Enable Performance Tracing ---
+/trace tps on
+/trace tpsperf on
+
+# --- Set Model ---
+/model ${model_name}
+
+# --- Set System Prompt ---
+/system "You are a Shakespearean poetry expert and translator. For each sonnet, provide: 1) The original English sonnet by Shakespeare, 2) Chinese translation, 3) Pinyin romanization of the Chinese translation. Do NOT provide any exegesis, commentary, or explanation. Output only the sonnet in three sections."
+
+# --- Sonnet 1 ---
+/multiline
+Generate Shakespeare Sonnet 1. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_01.txt
+wait 2
+
+# --- Sonnet 2 ---
+/multiline
+Generate Shakespeare Sonnet 2. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_02.txt
+wait 2
+
+# --- Sonnet 3 ---
+/multiline
+Generate Shakespeare Sonnet 3. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_03.txt
+wait 2
+
+# --- Sonnet 4 ---
+/multiline
+Generate Shakespeare Sonnet 4. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_04.txt
+wait 2
+
+# --- Sonnet 5 ---
+/multiline
+Generate Shakespeare Sonnet 5. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_05.txt
+wait 2
+
+# --- Sonnet 6 ---
+/multiline
+Generate Shakespeare Sonnet 6. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_06.txt
+wait 2
+
+# --- Sonnet 7 ---
+/multiline
+Generate Shakespeare Sonnet 7. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_07.txt
+wait 2
+
+# --- Sonnet 8 ---
+/multiline
+Generate Shakespeare Sonnet 8. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_08.txt
+wait 2
+
+# --- Sonnet 9 ---
+/multiline
+Generate Shakespeare Sonnet 9. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_09.txt
+wait 2
+
+# --- Sonnet 10 ---
+/multiline
+Generate Shakespeare Sonnet 10. Provide the original English text, Chinese translation, and Pinyin of the Chinese translation. No exegesis.
+;;
+/save ${model_name}_${run_id}_sonnet_10.txt
+wait 2
+
+# --- Save Performance Report ---
+/save ${model_name}_${run_id}_tps_report.txt
+
+# --- Disable Tracing ---
+/trace tps off
+/trace tpsperf off
+
+/echo "Shakespeare sonnet generation complete. Run ID: ${run_id}. 10 sonnets saved with prefix ${model_name}_${run_id}. TPS report saved to ${model_name}_${run_id}_tps_report.txt"

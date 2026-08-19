@@ -1,0 +1,61 @@
+<think>1.  **Analyze the Request:**
+    *   Author: Du Fu (杜甫)
+    *   Poem number: 4
+    *   Output format: 1) Chinese original, 2) Pinyin romanization, 3) English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem 1 was "春望" (Spring Prospect)
+    *   Poem 2 was "望岳" (Gazing at the Mountain)
+    *   Poem 3 was "春夜喜雨" (Joyful Rain on a Spring Night)
+    *   Poem 4 should be another famous Du Fu poem. Good candidates: "登高" (Climbing High), "绝句" (Quatrain - two golden orioles), "客至" (A Guest Arrives), "月夜" (Moonlit Night), "茅屋为秋风所破歌" (Song of My Thatched Roof Ruined by Autumn Wind).
+    *   Let's go with "登高" (Climbing High). It's one of his most celebrated masterpieces.
+
+3.  **Draft the Content for "登高" (Climbing High):**
+    *   *Chinese:*
+        风急天高猿啸哀，渚清沙白鸟飞回。
+        无边落木萧萧下，不尽长江滚滚来。
+        万里悲秋常作客，百年多病独登台。
+        艰难苦恨繁霜鬓，潦倒新停浊酒杯。
+    *   *Pinyin:*
+        Fēng jí tiān gāo yuán xiào āi, zhǔ qīng shā bái niǎo fēi huí.
+        Wú biān luò mù xiāo xiāo xià, bù jìn cháng jiāng gǔn gǔn lái.
+        Wàn lǐ bēi qiū cháng zuò kè, bǎi nián duō bìng dú dēng tái.
+        Jiān nán kǔ hèn fán shuāng bìn, liáo dǎo xīn tíng zhuó jiǔ bēi.
+    *   *English Translation:*
+        The wind is swift, the sky is high, the apes wail mournfully,
+        The isle is clear, the sand is white, the birds fly in circles.
+        Boundless falling leaves rustle down,
+        The endless Yangtze River rolls on.
+        Ten thousand miles of sad autumn, I am always a guest,
+        In a life of a hundred years, often ill, I climb the terrace alone.
+        Hardship and bitter regret have frosted my hair,
+        Down and out, I have newly stopped drinking my cloudy wine.
+
+4.  **Review against Constraints:**
+    *   Chinese original included? Yes.
+    *   Pinyin included? Yes.
+    *   English translation included? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Only the poem in three sections? Yes.
+
+5.  **Final Output Generation:** (Assemble the drafted parts)</think>
+
+风急天高猿啸哀，渚清沙白鸟飞回。
+无边落木萧萧下，不尽长江滚滚来。
+万里悲秋常作客，百年多病独登台。
+艰难苦恨繁霜鬓，潦倒新停浊酒杯。
+
+Fēng jí tiān gāo yuán xiào āi, zhǔ qīng shā bái niǎo fēi huí.
+Wú biān luò mù xiāo xiāo xià, bù jìn cháng jiāng gǔn gǔn lái.
+Wàn lǐ bēi qiū cháng zuò kè, bǎi nián duō bìng dú dēng tái.
+Jiān nán kǔ hèn fán shuāng bìn, liáo dǎo xīn tíng zhuó jiǔ bēi.
+
+The wind is swift, the sky is high, the apes wail mournfully,
+The isle is clear, the sand is white, the birds fly in circles.
+Boundless falling leaves rustle down,
+The endless Yangtze River rolls on.
+Ten thousand miles of sad autumn, I am always a guest,
+In a life of a hundred years, often ill, I climb the terrace alone.
+Hardship and bitter regret have frosted my hair,
+Down and out, I have newly stopped drinking my cloudy wine.

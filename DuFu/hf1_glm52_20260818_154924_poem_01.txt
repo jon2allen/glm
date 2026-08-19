@@ -1,0 +1,58 @@
+<think>1.  **Analyze the Request:**
+    *   Author: Du Fu (杜甫)
+    *   Content: Poem 1 (any authentic poem by Du Fu, let's pick a famous one like "Spring View" / 春望).
+    *   Format: Three sections: 1) Original Chinese text, 2) Pinyin romanization, 3) English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output *only* the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem: 《春望》 (Spring View)
+    *   Text:
+        国破山河在，城春草木深。
+        感时花溅泪，恨别鸟惊心。
+        烽火连三月，家书抵万金。
+        白头搔更短，浑欲不胜簪。
+
+3.  **Generate Pinyin:**
+    *   Guó pò shān hé zài, chéng chūn cǎo mù shēn.
+    *   Gǎn shí huā jiàn lèi, hèn bié niǎo jīng xīn.
+    *   Fēng huǒ lián sān yuè, jiā shū dǐ wàn jīn.
+    *   Bái tóu sāo gèng duǎn, hún yù bù shèng zān.
+
+4.  **Generate English Translation:**
+    *   The state is shattered, but the mountains and rivers remain; / In the city in spring, grass and weeds grow deep.
+    *   Moved by the times, flowers draw tears; / Hating separation, birds startle the heart.
+    *   Beacon fires have burned for three months; / A letter from home is worth ten thousand pieces of gold.
+    *   White hair, scratched, becomes even shorter; / So sparse it can hardly hold a hairpin.
+
+5.  **Format the Output:**
+    *   Section 1: Chinese text
+    *   Section 2: Pinyin
+    *   Section 3: English translation
+    *   Ensure absolutely no extra text, intro, or outro.
+
+6.  **Review against constraints:**
+    *   Authentic Du Fu poem? Yes.
+    *   Three sections? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Output *only* the poem? Yes.
+
+7.  **Final Output Generation:** (Drafting exactly as requested)</think>
+
+国破山河在，城春草木深。
+感时花溅泪，恨别鸟惊心。
+烽火连三月，家书抵万金。
+白头搔更短，浑欲不胜簪。
+
+Guó pò shān hé zài, chéng chūn cǎo mù shēn.
+Gǎn shí huā jiàn lèi, hèn bié niǎo jīng xīn.
+Fēng huǒ lián sān yuè, jiā shū dǐ wàn jīn.
+Bái tóu sāo gèng duǎn, hún yù bù shèng zān.
+
+The state is shattered, but the mountains and rivers remain,
+In the city in spring, grass and weeds grow deep.
+Moved by the times, flowers draw tears,
+Hating separation, birds startle the heart.
+Beacon fires have burned for three months,
+A letter from home is worth ten thousand pieces of gold.
+White hair, scratched, becomes even shorter,
+So sparse it can hardly hold a hairpin.

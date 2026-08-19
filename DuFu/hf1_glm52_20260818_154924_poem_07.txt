@@ -1,0 +1,50 @@
+<think>1.  **Analyze the Request:**
+    *   Target: Poem 7 of Du Fu.
+    *   Format: 1) Chinese original, 2) Pinyin romanization, 3) English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem 1: 春望
+    *   Poem 2: 望岳
+    *   Poem 3: 春夜喜雨
+    *   Poem 4: 登高
+    *   Poem 5: 蜀相
+    *   Poem 6: 闻官军收河南河北
+    *   Poem 7: Let's choose another famous one. "绝句" (两个黄鹂鸣翠柳) is very iconic. Or "月夜" (今夜鄜州月). Let's go with "绝句" (两个黄鹂鸣翠柳) as it's highly recognizable and perfectly fits the format.
+
+3.  **Draft the Content:**
+    *   *Chinese:*
+        两个黄鹂鸣翠柳，
+        一行白鹭上青天。
+        窗含西岭千秋雪，
+        门泊东吴万里船。
+    *   *Pinyin:*
+        Liǎng gè huáng lí míng cuì liǔ,
+        Yī xíng bái lù shàng qīng tiān.
+        Chuāng hán xī lǐng qiān qiū xuě,
+        Mén bó dōng Wú wàn lǐ chuán.
+    *   *English Translation:*
+        Two golden orioles sing in the green willows,
+        A row of white egrets soars into the blue sky.
+        The window frames the thousand-year snow of the western peaks,
+        The door moors a boat from distant Dongwu, ten thousand miles away.
+
+4.  **Review against Constraints:**
+    *   Chinese original included? Yes.
+    *   Pinyin included? Yes.
+    *   English translation included? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Only the poem in three sections? Yes.
+
+5.  **Final Output Generation:** (Assemble the drafted parts)</think>
+
+两个黄鹂鸣翠柳，一行白鹭上青天。
+窗含西岭千秋雪，门泊东吴万里船。
+
+Liǎng gè huáng lí míng cuì liǔ, yī xíng bái lù shàng qīng tiān.
+Chuāng hán xī lǐng qiān qiū xuě, mén bó dōng Wú wàn lǐ chuán.
+
+Two golden orioles sing in the green willows,
+A row of white egrets soars into the blue sky.
+My window frames the thousand-year snow of the western peaks,
+My door moors boats from Eastern Wu, ten thousand miles away.

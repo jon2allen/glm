@@ -1,0 +1,75 @@
+<think>1.  **Analyze the Request:**
+    *   Target: Poem 9 of Du Fu.
+    *   Format: 1) Chinese original, 2) Pinyin romanization, 3) English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   I've already provided:
+        1. 春望
+        2. 望岳
+        3. 春夜喜雨
+        4. 登高
+        5. 蜀相
+        6. 闻官军收河南河北
+        7. 绝句 (两个黄鹂鸣翠柳)
+        8. 登岳阳楼
+    *   Need another famous Du Fu poem.
+    *   Options: 月夜, 茅屋为秋风所破歌, 旅夜书怀, 江畔独步寻花, 赠花卿, 客至, 望春, 石壕吏, 月夜忆舍弟.
+    *   Let's go with "月夜" (Moonlit Night) - "今夜鄜州月，闺中只独看..." It's very famous and beautiful.
+    *   Wait, let's consider "旅夜书怀" (Thoughts Written while Traveling at Night) - "细草微风岸，危樯独夜舟..." Also excellent.
+    *   Let's use "月夜" (Moonlit Night).
+
+3.  **Draft the Content for "月夜" (Moonlit Night):**
+    *   *Chinese:*
+        今夜鄜州月，闺中只独看。
+        遥怜小儿女，未解忆长安。
+        香雾云鬟湿，清辉玉臂寒。
+        何时倚虚幌，双照泪痕干。
+    *   *Pinyin:*
+        Jīn yè Fū zhōu yuè, guī zhōng zhǐ dú kàn.
+        Yáo lián xiǎo ér nǚ, wèi jiě yì Cháng ān.
+        Xiāng wù yún huán shī, qīng huī yù bì hán.
+        Hé shí yǐ xū huǎng, shuāng zhào lèi hén gān.
+    *   *English Translation:*
+        Tonight the moon in Fuzhou,
+        She watches it alone from her chamber.
+        Far away, I pity my little children,
+        Too young to understand longing for Chang'an.
+        Fragrant mist dampens her cloud-like hair,
+        The clear moonlight chills her jade-white arms.
+        When will we lean together by the gauze curtain,
+        And let the moon shine on us both, drying the traces of our tears?
+
+4.  **Review against Constraints:**
+    *   Chinese original? Yes.
+    *   Pinyin? Yes.
+    *   English translation? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Only the poem in three sections? Yes.
+
+5.  **Final Polish:**
+    *   Ensure Pinyin tone marks are correct.
+    *   Jīn yè Fū zhōu yuè, guī zhōng zhǐ dú kàn. (kàn is 4th tone here, rhyming with ān, huǎng, gān - wait, 看 is kàn, 长安 is ān, 寒 is hán, 干 is gān. In classical rhyme, 看 can be kān or kàn. Usually read kàn here, but let's just use standard pinyin kàn).
+    *   Yáo lián xiǎo ér nǚ, wèi jiě yì Cháng ān.
+    *   Xiāng wù yún huán shī, qīng huī yù bì hán.
+    *   Hé shí yǐ xū huǎng, shuāng zhào lèi hén gān.
+    *   Looks good.</think>
+
+今夜鄜州月，闺中只独看。
+遥怜小儿女，未解忆长安。
+香雾云鬟湿，清辉玉臂寒。
+何时倚虚幌，双照泪痕干。
+
+Jīn yè Fū zhōu yuè, guī zhōng zhǐ dú kàn.
+Yáo lián xiǎo ér nǚ, wèi jiě yì Cháng ān.
+Xiāng wù yún huán shī, qīng huī yù bì hán.
+Hé shí yǐ xū huǎng, shuāng zhào lèi hén gān.
+
+Tonight the moon in Fuzhou,
+She gazes at it alone from the chamber.
+From afar, I pity my little children,
+Too young to understand longing for Chang'an.
+Fragrant mist dampens her cloud-like hair,
+The clear moonlight chills her jade-white arms.
+When will we lean together by the gauze window,
+And let it shine on us both, drying the traces of tears?

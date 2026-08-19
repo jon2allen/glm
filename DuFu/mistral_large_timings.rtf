@@ -1,0 +1,484 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 command /script with  generate_dufu_poems.chatdsl\
+Loading script:  generate_dufu_poems.chatdsl\
+Executing: set model_name = "mistral_1"\
+Executing: /stream on\
+Streaming responses enabled\
+Executing: /trace tps on\
+Trace tps set to True\
+Executing: /trace tpsperf on\
+Trace tpsperf set to True\
+Executing: /model $\{model_name\}\
+Switched to model: mistral-large-2512 (alias: mistral_1)\
+Executing: /system "You are a classical Chinese poetry expert. You generate authentic poems by Du Fu (\uc0\u26460 \u29995 ). For each poem, provide: 1) The original Chinese text, 2) Pinyin romanization, 3) English translation. Do NOT provide any exegesis, commentary, or explanation. Output only the poem in three sections."\
+System message updated: You are a classical Chinese poetry expert. You generate authentic poems by Du Fu (\uc0\u26460 \u29995 ). For each poem, provide: 1) The original Chinese text, 2) Pinyin romanization, 3) English translation. Do NOT provide any exegesis, commentary, or explanation. Output only the poem in three sections.\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 1 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u26149 \u26395 **\
+\
+\uc0\u22269 \u30772 \u23665 \u27827 \u22312 \u65292 \
+\uc0\u22478 \u26149 \u33609 \u26408 \u28145 \u12290 \
+\uc0\u24863 \u26102 \u33457 \u28293 \u27882 \u65292 \
+\uc0\u24680 \u21035 \u40479 \u24778 \u24515 \u12290 \
+\uc0\u28925 \u28779 \u36830 \u19977 \u26376 \u65292 \
+\uc0\u23478 \u20070 \u25269 \u19975 \u37329 \u12290 \
+\uc0\u30333 \u22836 \u25620 \u26356 \u30701 \u65292 \
+\uc0\u27985 \u27442 \u19981 \u32988 \u31786 \u12290 \
+\
+**Ch\uc0\u363 n W\'e0ng**\
+\
+Gu\'f3 p\'f2 sh\uc0\u257 n h\'e9 z\'e0i,\
+ch\'e9ng ch\uc0\u363 n c\u462 o m\'f9 sh\u275 n.\
+G\uc0\u462 n sh\'ed hu\u257  ji\'e0n l\'e8i,\
+h\'e8n bi\'e9 ni\uc0\u462 o j\u299 ng x\u299 n.\
+F\uc0\u275 ng hu\u466  li\'e1n s\u257 n yu\'e8,\
+ji\uc0\u257  sh\u363  d\u464  w\'e0n j\u299 n.\
+B\'e1i t\'f3u s\uc0\u257 o g\'e8ng du\u462 n,\
+h\'fan y\'f9 b\'f9 sh\'e8ng z\uc0\u257 n.\
+\
+**Spring Prospect**\
+\
+The state is broken, hills and rivers remain,\
+The city in spring, grass and trees grow deep.\
+Moved by the times, flowers shed tears,\
+Hating separation, birds startle the heart.\
+Beacon fires stretch through three months,\
+A letter from home is worth ten thousand gold.\
+My white hair, scratched, grows ever shorter,\
+Almost too thin to hold a hairpin.\
+\
+Execution time: 5.86 seconds\
+TPS (Total): 23.56 (Think: 0.00, Regular: 23.56)\
+TPS performance saved to 'tps+20260817_235027.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_01.txt\
+Last chat completion saved to 'mistral_1_poem_01.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 2 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u30331 \u39640 **\
+\
+\uc0\u39118 \u24613 \u22825 \u39640 \u29503 \u21880 \u21696 \u65292 \
+\uc0\u28186 \u28165 \u27801 \u30333 \u40479 \u39134 \u22238 \u12290 \
+\uc0\u26080 \u36793 \u33853 \u26408 \u33831 \u33831 \u19979 \u65292 \
+\uc0\u19981 \u23613 \u38271 \u27743 \u28378 \u28378 \u26469 \u12290 \
+\uc0\u19975 \u37324 \u24754 \u31179 \u24120 \u20316 \u23458 \u65292 \
+\uc0\u30334 \u24180 \u22810 \u30149 \u29420 \u30331 \u21488 \u12290 \
+\uc0\u33392 \u38590 \u33510 \u24680 \u32321 \u38684 \u39699 \u65292 \
+\uc0\u28518 \u20498 \u26032 \u20572 \u27978 \u37202 \u26479 \u12290 \
+\
+**D\uc0\u275 ng G\u257 o**\
+\
+F\uc0\u275 ng j\'ed ti\u257 n g\u257 o yu\'e1n xi\'e0o \u257 i,\
+zh\uc0\u468  q\u299 ng sh\u257  b\'e1i ni\u462 o f\u275 i hu\'ed.\
+W\'fa bi\uc0\u257 n lu\'f2 m\'f9 xi\u257 o xi\u257 o xi\'e0,\
+b\'f9 j\'ecn ch\'e1ng ji\uc0\u257 ng g\u468 n g\u468 n l\'e1i.\
+W\'e0n l\uc0\u464  b\u275 i qi\u363  ch\'e1ng zu\'f2 k\'e8,\
+b\uc0\u462 i ni\'e1n du\u333  b\'ecng d\'fa d\u275 ng t\'e1i.\
+Ji\uc0\u257 n n\'e1n k\u468  h\'e8n f\'e1n shu\u257 ng b\'ecn,\
+li\'e1o d\uc0\u462 o x\u299 n t\'edng zhu\'f3 ji\u468  b\u275 i.\
+\
+**Climbing High**\
+\
+The wind is fierce, the sky is high, apes wail in sorrow,\
+Islets clear, sands white, birds wheel and return.\
+Endless falling leaves rustle down,\
+The boundless Yangtze rolls on ceaselessly.\
+A thousand miles from home, I grieve in autumn\'92s guest,\
+A lifetime of illness, alone I climb the height.\
+Hardship and bitter regret frost my temples thick,\
+In my decline, I\'92ve newly ceased my muddy wine.\
+\
+Execution time: 8.81 seconds\
+TPS (Total): 20.66 (Think: 0.00, Regular: 20.66)\
+TPS performance saved to 'tps+20260817_235038.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_02.txt\
+Last chat completion saved to 'mistral_1_poem_02.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 3 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u26376 \u22812 **\
+\
+\uc0\u20170 \u22812 \u37148 \u24030 \u26376 \u65292 \
+\uc0\u38394 \u20013 \u21482 \u29420 \u30475 \u12290 \
+\uc0\u36965 \u24604 \u23567 \u20799 \u22899 \u65292 \
+\uc0\u26410 \u35299 \u24518 \u38271 \u23433 \u12290 \
+\uc0\u39321 \u38654 \u20113 \u39711 \u28287 \u65292 \
+\uc0\u28165 \u36745 \u29577 \u33218 \u23506 \u12290 \
+\uc0\u20309 \u26102 \u20506 \u34394 \u24140 \u65292 \
+\uc0\u21452 \u29031 \u27882 \u30165 \u24178 \u12290 \
+\
+**Yu\'e8 Y\'e8**\
+\
+J\uc0\u299 n y\'e8 F\u363  zh\u333 u yu\'e8,\
+gu\uc0\u299  zh\u333 ng zh\u464  d\'fa k\'e0n.\
+Y\'e1o li\'e1n xi\uc0\u462 o \'e9r n\u474 ,\
+w\'e8i ji\uc0\u283  y\'ec Ch\'e1ng'\u257 n.\
+Xi\uc0\u257 ng w\'f9 y\'fan hu\'e1n sh\u299 ,\
+q\uc0\u299 ng hu\u299  y\'f9 b\'ec h\'e1n.\
+H\'e9 sh\'ed y\uc0\u464  x\u363  hu\u462 ng,\
+shu\uc0\u257 ng zh\'e0o l\'e8i h\'e9n g\u257 n.\
+\
+**Moonlit Night**\
+\
+Tonight in Fuzhou, the moon shines,\
+In her chamber, she alone gazes.\
+From afar, I pity our young children,\
+Who do not yet understand longing for Chang\'92an.\
+Fragrant mist dampens her cloud-like hair,\
+Clear moonlight chills her jade-white arms.\
+When shall we lean by the sheer curtain together,\
+Our tears dried in its twin glow?\
+\
+Execution time: 5.88 seconds\
+TPS (Total): 23.29 (Think: 0.00, Regular: 23.29)\
+TPS performance saved to 'tps+20260817_235046.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_03.txt\
+Last chat completion saved to 'mistral_1_poem_03.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 4 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u33541 \u23627 \u20026 \u31179 \u39118 \u25152 \u30772 \u27468 **\
+\
+\uc0\u20843 \u26376 \u31179 \u39640 \u39118 \u24594 \u21495 \u65292 \
+\uc0\u21367 \u25105 \u23627 \u19978 \u19977 \u37325 \u33541 \u12290 \
+\uc0\u33541 \u39134 \u28193 \u27743 \u27922 \u27743 \u37066 \u65292 \
+\uc0\u39640 \u32773 \u25346 \u32613 \u38271 \u26519 \u26786 \u65292 \
+\uc0\u19979 \u32773 \u39128 \u36716 \u27785 \u22616 \u22387 \u12290 \
+\uc0\u21335 \u26449 \u32676 \u31461 \u27450 \u25105 \u32769 \u26080 \u21147 \u65292 \
+\uc0\u24525 \u33021 \u23545 \u38754 \u20026 \u30423 \u36156 \u65292 \
+\uc0\u20844 \u28982 \u25265 \u33541 \u20837 \u31481 \u21435 \u12290 \
+\uc0\u21767 \u28966 \u21475 \u29157 \u21628 \u19981 \u24471 \u65292 \
+\uc0\u24402 \u26469 \u20506 \u26454 \u33258 \u21497 \u24687 \u12290 \
+\uc0\u20420 \u39031 \u39118 \u23450 \u20113 \u22696 \u33394 \u65292 \
+\uc0\u31179 \u22825 \u28448 \u28448 \u21521 \u26127 \u40657 \u12290 \
+\uc0\u24067 \u34942 \u22810 \u24180 \u20919 \u20284 \u38081 \u65292 \
+\uc0\u23047 \u20799 \u24694 \u21351 \u36367 \u37324 \u35010 \u12290 \
+\uc0\u24202 \u22836 \u23627 \u28431 \u26080 \u24178 \u22788 \u65292 \
+\uc0\u38632 \u33050 \u22914 \u40635 \u26410 \u26029 \u32477 \u12290 \
+\uc0\u33258 \u32463 \u20007 \u20081 \u23569 \u30561 \u30496 \u65292 \
+\uc0\u38271 \u22812 \u27838 \u28287 \u20309 \u30001 \u24443 \u65311 \
+\uc0\u23433 \u24471 \u24191 \u21414 \u21315 \u19975 \u38388 \u65292 \
+\uc0\u22823 \u24199 \u22825 \u19979 \u23506 \u22763 \u20465 \u27426 \u39068 \u65292 \
+\uc0\u39118 \u38632 \u19981 \u21160 \u23433 \u22914 \u23665 \u65281 \
+\uc0\u21596 \u21628 \u65281 \
+\uc0\u20309 \u26102 \u30524 \u21069 \u31361 \u20800 \u35265 \u27492 \u23627 \u65292 \
+\uc0\u21566 \u24208 \u29420 \u30772 \u21463 \u20923 \u27515 \u20134 \u36275 \u65281 \
+\
+**M\'e1o W\uc0\u363  W\'e8i Qi\u363  F\u275 ng Su\u466  P\'f2 G\u275 **\
+\
+B\uc0\u257  yu\'e8 qi\u363  g\u257 o f\u275 ng n\'f9 h\'e1o,\
+ju\uc0\u462 n w\u466  w\u363  sh\'e0ng s\u257 n ch\'f3ng m\'e1o.\
+M\'e1o f\uc0\u275 i d\'f9 ji\u257 ng s\u462  ji\u257 ng ji\u257 o,\
+g\uc0\u257 o zh\u283  gu\'e0 ju\'e0n ch\'e1ng l\'edn sh\u257 o,\
+xi\'e0 zh\uc0\u283  pi\u257 o zhu\u462 n ch\'e9n t\'e1ng \'e0o.\
+N\'e1n c\uc0\u363 n q\'fan t\'f3ng q\u299  w\u466  l\u462 o w\'fa l\'ec,\
+r\uc0\u283 n n\'e9ng du\'ec mi\'e0n w\'e9i d\'e0o z\'e9i,\
+g\uc0\u333 ng r\'e1n b\'e0o m\'e1o r\'f9 zh\'fa q\'f9.\
+Ch\'fan ji\uc0\u257 o k\u466 u z\'e0o h\u363  b\'f9 d\'e9,\
+gu\uc0\u299  l\'e1i y\u464  zh\'e0ng z\'ec t\'e0n x\u299 .\
+\'c9 q\uc0\u464 ng f\u275 ng d\'ecng y\'fan m\'f2 s\'e8,\
+qi\uc0\u363  ti\u257 n m\'f2 m\'f2 xi\'e0ng h\u363 n h\u275 i.\
+B\'f9 q\uc0\u299 n du\u333  ni\'e1n l\u283 ng s\'ec ti\u283 ,\
+ji\uc0\u257 o \'e9r \'e8 w\'f2 t\'e0 l\u464  li\'e8.\
+Chu\'e1ng t\'f3u w\uc0\u363  l\'f2u w\'fa g\u257 n ch\'f9,\
+y\uc0\u468  ji\u462 o r\'fa m\'e1 w\'e8i du\'e0n ju\'e9.\
+Z\'ec j\uc0\u299 ng s\u257 ng lu\'e0n sh\u462 o shu\'ec mi\'e1n,\
+ch\'e1ng y\'e8 zh\uc0\u257 n sh\u299  h\'e9 y\'f3u ch\'e8?\
+\uc0\u256 n d\'e9 gu\u462 ng sh\'e0 qi\u257 n w\'e0n ji\u257 n,\
+d\'e0 b\'ec ti\uc0\u257 n xi\'e0 h\'e1n sh\'ec j\'f9 hu\u257 n y\'e1n,\
+f\uc0\u275 ng y\u468  b\'f9 d\'f2ng \u257 n r\'fa sh\u257 n!\
+W\uc0\u363  h\u363 !\
+H\'e9 sh\'ed y\uc0\u462 n qi\'e1n t\u363  w\'f9 ji\'e0n c\u464  w\u363 ,\
+w\'fa l\'fa d\'fa p\'f2 sh\'f2u d\'f2ng s\uc0\u464  y\'ec z\'fa!\
+\
+**Song of My Thatched Roof Torn by the Autumn Wind**\
+\
+In the eighth month, autumn high, the wind howls in fury,\
+Tearing three layers of thatch from my roof.\
+The thatch flies across the river, scattering over the riverbank,\
+Some snagged high in the treetops,\
+Some swirling low into the pond\'92s depths.\
+The village boys, bullying me for my age and weakness,\
+Shamelessly face me as thieves,\
+Boldly seizing the thatch and running into the bamboo grove.\
+My lips parched, my throat dry, I can\'92t call them back,\
+Returning, I lean on my staff and sigh.\
+Soon the wind calms, clouds dark as ink,\
+The autumn sky, vast and dim, turns to dusk.\
+My old cotton quilt, cold as iron through the years,\
+My restless child kicks it to shreds.\
+The roof leaks by my bed, no dry spot left,\
+Raindrops fall like hemp, unending.\
+Since the chaos of war, I\'92ve slept little,\
+How to endure this long night soaked in wet?\
+Oh, when shall I see towering mansions by the thousands,\
+Sheltering all the poor scholars of the world, their faces bright,\
+Unshaken by wind or rain, steadfast as mountains!\
+Alas!\
+If only such a house should suddenly appear before my eyes,\
+Even if my own hut is torn apart and I freeze to death, I\'92d be content!\
+\
+Execution time: 26.52 seconds\
+TPS (Total): 19.76 (Think: 0.00, Regular: 19.76)\
+TPS performance saved to 'tps+20260817_235114.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_04.txt\
+Last chat completion saved to 'mistral_1_poem_04.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 5 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u38395 \u23448 \u20891 \u25910 \u27827 \u21335 \u27827 \u21271 **\
+\
+\uc0\u21073 \u22806 \u24573 \u20256 \u25910 \u34015 \u21271 \u65292 \
+\uc0\u21021 \u38395 \u28053 \u27882 \u28385 \u34915 \u35059 \u12290 \
+\uc0\u21364 \u30475 \u22971 \u23376 \u24833 \u20309 \u22312 \u65292 \
+\uc0\u28459 \u21367 \u35799 \u20070 \u21916 \u27442 \u29378 \u12290 \
+\uc0\u30333 \u26085 \u25918 \u27468 \u39035 \u32437 \u37202 \u65292 \
+\uc0\u38738 \u26149 \u20316 \u20276 \u22909 \u36824 \u20065 \u12290 \
+\uc0\u21363 \u20174 \u24052 \u23777 \u31359 \u24043 \u23777 \u65292 \
+\uc0\u20415 \u19979 \u35140 \u38451 \u21521 \u27931 \u38451 \u12290 \
+\
+**W\'e9n Gu\uc0\u257 n J\u363 n Sh\u333 u H\'e9 N\'e1n H\'e9 B\u283 i**\
+\
+Ji\'e0n w\'e0i h\uc0\u363  chu\'e1n sh\u333 u J\'ec b\u283 i,\
+ch\uc0\u363  w\'e9n t\'ec l\'e8i m\u462 n y\u299  shang.\
+Qu\'e8 k\'e0n q\uc0\u299  z\u464  ch\'f3u h\'e9 z\'e0i,\
+m\'e0n ju\uc0\u462 n sh\u299  sh\u363  x\u464  y\'f9 ku\'e1ng.\
+B\'e1i r\'ec f\'e0ng g\uc0\u275  x\u363  z\'f2ng ji\u468 ,\
+q\uc0\u299 ng ch\u363 n zu\'f2 b\'e0n h\u462 o hu\'e1n xi\u257 ng.\
+J\'ed c\'f3ng B\uc0\u257  xi\'e1 chu\u257 n W\u363  xi\'e1,\
+bi\'e0n xi\'e0 Xi\uc0\u257 ng y\'e1ng xi\'e0ng Lu\'f2 y\'e1ng.\
+\
+**Hearing the Imperial Army Has Recaptured He'nan and He'bei**\
+\
+Beyond the Sword Gate, news suddenly comes of Jibei\'92s recapture,\
+At first hearing, tears soak my robes.\
+I turn to see my wife and children\'97where is their sorrow now?\
+Haphazardly I roll up my books, wild with joy.\
+In broad daylight, I must sing and drink to my heart\'92s content,\
+With spring\'92s company, how fine to return home!\
+Straight from Ba Gorge through Wu Gorge,\
+Then down to Xiangyang and on to Luoyang.\
+\
+Execution time: 8.13 seconds\
+TPS (Total): 24.85 (Think: 0.00, Regular: 24.85)\
+TPS performance saved to 'tps+20260817_235125.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_05.txt\
+Last chat completion saved to 'mistral_1_poem_05.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 6 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u32477 \u21477 \u22235 \u39318 \'b7\u20854 \u19977 **\
+\
+\uc0\u20004 \u20010 \u40644 \u40514 \u40483 \u32736 \u26611 \u65292 \
+\uc0\u19968 \u34892 \u30333 \u40557 \u19978 \u38738 \u22825 \u12290 \
+\uc0\u31383 \u21547 \u35199 \u23725 \u21315 \u31179 \u38634 \u65292 \
+\uc0\u38376 \u27850 \u19996 \u21556 \u19975 \u37324 \u33337 \u12290 \
+\
+**Ju\'e9 J\'f9 S\'ec Sh\uc0\u466 u \'b7 Q\'ed S\u257 n**\
+\
+Li\uc0\u462 ng g\'e8 hu\'e1ng l\'ed m\'edng cu\'ec li\u468 ,\
+y\uc0\u299  h\'e1ng b\'e1i l\'f9 sh\'e0ng q\u299 ng ti\u257 n.\
+Chu\uc0\u257 ng h\'e1n X\u299  L\u464 ng qi\u257 n qi\u363  xu\u283 ,\
+m\'e9n b\'f3 D\uc0\u333 ng W\'fa w\'e0n l\u464  chu\'e1n.\
+\
+**Quatrain No. 3**\
+\
+Two golden orioles sing in the emerald willows,\
+A row of white egrets ascends the blue sky.\
+My window frames the Western Mountains\'92 eternal snow,\
+My gate moors the Eastern Wu\'92s ships from a thousand miles away.\
+\
+Execution time: 4.52 seconds\
+TPS (Total): 23.22 (Think: 0.00, Regular: 23.22)\
+TPS performance saved to 'tps+20260817_235131.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_06.txt\
+Last chat completion saved to 'mistral_1_poem_06.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 7 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u27743 \u21335 \u36898 \u26446 \u40863 \u24180 **\
+\
+\uc0\u23696 \u29579 \u23429 \u37324 \u23547 \u24120 \u35265 \u65292 \
+\uc0\u23828 \u20061 \u22530 \u21069 \u20960 \u24230 \u38395 \u12290 \
+\uc0\u27491 \u26159 \u27743 \u21335 \u22909 \u39118 \u26223 \u65292 \
+\uc0\u33853 \u33457 \u26102 \u33410 \u21448 \u36898 \u21531 \u12290 \
+\
+**Ji\uc0\u257 ng N\'e1n F\'e9ng L\u464  Gu\u299  Ni\'e1n**\
+\
+Q\'ed w\'e1ng zh\'e1i l\uc0\u464  x\'fan ch\'e1ng ji\'e0n,\
+Cu\uc0\u299  ji\u468  t\'e1ng qi\'e1n j\u464  d\'f9 w\'e9n.\
+Zh\'e8ng sh\'ec ji\uc0\u257 ng n\'e1n h\u462 o f\u275 ng j\u464 ng,\
+lu\'f2 hu\uc0\u257  sh\'ed ji\'e9 y\'f2u f\'e9ng j\u363 n.\
+\
+**Encountering Li Guinian in Jiangnan**\
+\
+At Prince Qi\'92s mansion, we often met,\
+In Cui Jiu\'92s hall, I heard you play many times.\
+Now in Jiangnan\'92s fine scenery,\
+Amid falling blossoms, I meet you again.\
+\
+Execution time: 4.47 seconds\
+TPS (Total): 23.69 (Think: 0.00, Regular: 23.69)\
+TPS performance saved to 'tps+20260817_235138.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_07.txt\
+Last chat completion saved to 'mistral_1_poem_07.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 8 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u26053 \u22812 \u20070 \u24576 **\
+\
+\uc0\u32454 \u33609 \u24494 \u39118 \u23736 \u65292 \
+\uc0\u21361 \u27183 \u29420 \u22812 \u33311 \u12290 \
+\uc0\u26143 \u22402 \u24179 \u37326 \u38420 \u65292 \
+\uc0\u26376 \u28044 \u22823 \u27743 \u27969 \u12290 \
+\uc0\u21517 \u23682 \u25991 \u31456 \u33879 \u65292 \
+\uc0\u23448 \u24212 \u32769 \u30149 \u20241 \u12290 \
+\uc0\u39128 \u39128 \u20309 \u25152 \u20284 \u65292 \
+\uc0\u22825 \u22320 \u19968 \u27801 \u40485 \u12290 \
+\
+**L\uc0\u474  Y\'e8 Sh\u363  Hu\'e1i**\
+\
+X\'ec c\uc0\u462 o w\u275 i f\u275 ng \'e0n,\
+w\uc0\u275 i qi\'e1ng d\'fa y\'e8 zh\u333 u.\
+X\uc0\u299 ng chu\'ed p\'edng y\u283  ku\'f2,\
+yu\'e8 y\uc0\u466 ng d\'e0 ji\u257 ng li\'fa.\
+M\'edng q\uc0\u464  w\'e9n zh\u257 ng zh\'f9,\
+gu\uc0\u257 n y\u299 ng l\u462 o b\'ecng xi\u363 .\
+Pi\uc0\u257 o pi\u257 o h\'e9 su\u466  s\'ec,\
+ti\uc0\u257 n d\'ec y\u299  sh\u257  \u333 u.\
+\
+**Writing My Thoughts on a Night Journey**\
+\
+Fine grass on the bank, a gentle breeze,\
+A tall mast, a lone night boat.\
+Stars hang low over the vast plain,\
+The moon surges in the great river\'92s flow.\
+Is fame won by writing alone?\
+Office should end with age and illness.\
+Adrift, what do I resemble?\
+A lone gull between heaven and earth.\
+\
+Execution time: 5.88 seconds\
+TPS (Total): 24.13 (Think: 0.00, Regular: 24.13)\
+TPS performance saved to 'tps+20260817_235145.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_08.txt\
+Last chat completion saved to 'mistral_1_poem_08.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 9 of Du Fu. Provide the Chinese orig...\
+Assistant: **\uc0\u26149 \u22812 \u21916 \u38632 **\
+\
+\uc0\u22909 \u38632 \u30693 \u26102 \u33410 \u65292 \
+\uc0\u24403 \u26149 \u20035 \u21457 \u29983 \u12290 \
+\uc0\u38543 \u39118 \u28508 \u20837 \u22812 \u65292 \
+\uc0\u28070 \u29289 \u32454 \u26080 \u22768 \u12290 \
+\uc0\u37326 \u24452 \u20113 \u20465 \u40657 \u65292 \
+\uc0\u27743 \u33337 \u28779 \u29420 \u26126 \u12290 \
+\uc0\u26195 \u30475 \u32418 \u28287 \u22788 \u65292 \
+\uc0\u33457 \u37325 \u38182 \u23448 \u22478 \u12290 \
+\
+**Ch\uc0\u363 n Y\'e8 X\u464  Y\u468 **\
+\
+H\uc0\u462 o y\u468  zh\u299  sh\'ed ji\'e9,\
+d\uc0\u257 ng ch\u363 n n\u462 i f\u257  sh\u275 ng.\
+Su\'ed f\uc0\u275 ng qi\'e1n r\'f9 y\'e8,\
+r\'f9n w\'f9 x\'ec w\'fa sh\uc0\u275 ng.\
+Y\uc0\u283  j\'ecng y\'fan j\'f9 h\u275 i,\
+ji\uc0\u257 ng chu\'e1n hu\u466  d\'fa m\'edng.\
+Xi\uc0\u462 o k\'e0n h\'f3ng sh\u299  ch\'f9,\
+hu\uc0\u257  zh\'f2ng J\u464 n Gu\u257 n ch\'e9ng.\
+\
+**Happy Rain on a Spring Night**\
+\
+Good rain knows the season,\
+It falls when spring arrives.\
+With the wind, it steals in by night,\
+Moistening all things softly, soundlessly.\
+Wild paths and clouds are both dark,\
+Only the riverboat\'92s light shines bright.\
+At dawn, see the red, wet places\'97\
+Flowers heavy in Brocade City.\
+\
+Execution time: 5.54 seconds\
+TPS (Total): 24.20 (Think: 0.00, Regular: 24.20)\
+TPS performance saved to 'tps+20260817_235153.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_09.txt\
+Last chat completion saved to 'mistral_1_poem_09.txt'.\
+Executing: wait 2\
+Executing: /multiline\
+Multi-line mode enabled. Use ;; to end input\
+Executing multi-line prompt: Generate Poem 10 of Du Fu. Provide the Chinese ori...\
+Assistant: **\uc0\u34560 \u30456 **\
+\
+\uc0\u19998 \u30456 \u31072 \u22530 \u20309 \u22788 \u23547 \u65292 \
+\uc0\u38182 \u23448 \u22478 \u22806 \u26575 \u26862 \u26862 \u12290 \
+\uc0\u26144 \u38454 \u30887 \u33609 \u33258 \u26149 \u33394 \u65292 \
+\uc0\u38548 \u21494 \u40644 \u40514 \u31354 \u22909 \u38899 \u12290 \
+\uc0\u19977 \u39038 \u39057 \u28902 \u22825 \u19979 \u35745 \u65292 \
+\uc0\u20004 \u26397 \u24320 \u27982 \u32769 \u33251 \u24515 \u12290 \
+\uc0\u20986 \u24072 \u26410 \u25463 \u36523 \u20808 \u27515 \u65292 \
+\uc0\u38271 \u20351 \u33521 \u38596 \u27882 \u28385 \u35167 \u12290 \
+\
+**Sh\uc0\u468  Xi\'e0ng**\
+\
+Ch\'e9ng xi\'e0ng c\'ed t\'e1ng h\'e9 ch\'f9 x\'fan,\
+J\uc0\u464 n gu\u257 n ch\'e9ng w\'e0i b\u462 i s\u275 n s\u275 n.\
+Y\'ecng ji\uc0\u275  b\'ec c\u462 o z\'ec ch\u363 n s\'e8,\
+g\'e9 y\'e8 hu\'e1ng l\'ed k\uc0\u333 ng h\u462 o y\u299 n.\
+S\uc0\u257 n g\'f9 p\'edn f\'e1n ti\u257 n xi\'e0 j\'ec,\
+li\uc0\u462 ng ch\'e1o k\u257 i j\'ec l\u462 o ch\'e9n x\u299 n.\
+Ch\uc0\u363  sh\u299  w\'e8i ji\'e9 sh\u275 n xi\u257 n s\u464 ,\
+ch\'e1ng sh\uc0\u464  y\u299 ng xi\'f3ng l\'e8i m\u462 n j\u299 n.\
+\
+**The Shu Chancellor**\
+\
+Where to seek the Chancellor\'92s shrine?\
+Beyond Brocade City, cypresses stand thick.\
+Green grass by the steps reflects spring\'92s hue,\
+Orioles sing behind leaves, their notes in vain.\
+Thrice summoned to plan the realm\'92s affairs,\
+His loyal heart served two reigns with grace.\
+Before his campaign succeeded, he died\'97\
+Ever since, heroes\'92 tears soak their lapels.\
+\
+Execution time: 7.51 seconds\
+TPS (Total): 24.90 (Think: 0.00, Regular: 24.90)\
+TPS performance saved to 'tps+20260817_235203.csv'\
+Variable 'SESSION_NAME' set.\
+Executing: /save $\{model_name\}_poem_10.txt\
+Last chat completion saved to 'mistral_1_poem_10.txt'.\
+Executing: wait 2\
+Executing: /save $\{model_name\}_tps_report.txt\
+Last chat completion saved to 'mistral_1_tps_report.txt'.\
+Executing: /trace tps off\
+Trace tps set to False\
+Executing: /trace tpsperf off\
+Trace tpsperf set to False\
+Executing: /echo "DuFu poem generation complete. 10 poems saved with prefix $\{model_name\}. TPS report saved to $\{model_name\}_tps_report.txt"\
+DuFu poem generation complete. 10 poems saved with prefix mistral_1. TPS report saved to mistral_1_tps_report.txt\
+Script execution finished\
+}

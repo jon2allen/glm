@@ -1,0 +1,66 @@
+<think>1.  **Analyze the Request:**
+    *   Author: Du Fu (杜甫)
+    *   Poem: Poem 2 (any authentic poem by Du Fu, presumably another famous one to follow up "Spring View" / 《春望》).
+    *   Format: Three sections (1. Chinese original, 2. Pinyin, 3. English translation).
+    *   Constraint: NO exegesis, commentary, or explanation. Output *only* the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem 1 was 《春望》.
+    *   Let's choose another iconic Du Fu poem. 《绝句》 "两个黄鹂鸣翠柳" or 《登高》 "风急天高猿啸哀" or 《望岳》 "岱宗夫如何" or 《月夜》 "今夜鄜州月".
+    *   Let's go with 《望岳》 (Gazing at the Mountain) - it's one of his earliest and most famous works.
+    *   Text of 《望岳》:
+        岱宗夫如何？齐鲁青未了。
+        造化钟神秀，阴阳割昏晓。
+        荡胸生曾云，决眦入归鸟。
+        会当凌绝顶，一览众山小。
+
+3.  **Prepare the Three Sections:**
+
+    *   *Section 1: Chinese Original*
+        岱宗夫如何？齐鲁青未了。
+        造化钟神秀，阴阳割昏晓。
+        荡胸生曾云，决眦入归鸟。
+        会当凌绝顶，一览众山小。
+
+    *   *Section 2: Pinyin*
+        Dài zōng fū rú hé? Qí Lǔ qīng wèi liǎo.
+        Zào huà zhōng shén xiù, yīn yáng gē hūn xiǎo.
+        Dàng xiōng shēng céng yún, jué zì rù guī niǎo.
+        Huì dāng líng jué dǐng, yī lǎn zhòng shān xiǎo.
+
+    *   *Section 3: English Translation*
+        What shall I say of the great peak of Mount Tai?
+        Its green stretches across Qi and Lu, endless.
+        Nature here has concentrated its divine beauty,
+        Its north and south sides divide the dusk and dawn.
+        Swelling clouds cleanse the chest,
+        Straining eyes follow the homeward birds.
+        I must ascend to the absolute summit,
+        And see all the lesser mountains in a single glance.
+
+4.  **Review against Constraints:**
+    *   Authentic Du Fu poem? Yes.
+    *   Three sections? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Output *only* the poem? Yes.
+
+5.  **Final Output Generation:** (Assemble the prepared text).</think>
+
+岱宗夫如何？齐鲁青未了。
+造化钟神秀，阴阳割昏晓。
+荡胸生曾云，决眦入归鸟。
+会当凌绝顶，一览众山小。
+
+Dài zōng fū rú hé? Qí Lǔ qīng wèi liǎo.
+Zào huà zhōng shén xiù, yīn yáng gē hūn xiǎo.
+Dàng xiōng shēng céng yún, jué zì rù guī niǎo.
+Huì dāng líng jué dǐng, yī lǎn zhòng shān xiǎo.
+
+What shall I say of the great peak of Mount Tai?
+Its green stretches across Qi and Lu, endless.
+Nature here has concentrated its divine beauty,
+Its north and south sides divide the dusk and dawn.
+Swelling clouds cleanse the chest,
+Straining eyes follow the homeward birds.
+I must ascend to the absolute summit,
+And see all the lesser mountains in a single glance.

@@ -1,0 +1,86 @@
+<think>1.  **Analyze the Request:**
+    *   Target: Poem 8 by Du Fu (杜甫).
+    *   Format: Three sections (Chinese original, Pinyin, English translation).
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Previous poems generated:
+        1. 春望
+        2. 望岳
+        3. 春夜喜雨
+        4. 登高
+        5. 蜀相
+        6. 闻官军收河南河北
+        7. 绝句 (两个黄鹂鸣翠柳)
+    *   Need another famous Du Fu poem.
+    *   Candidates:
+        *   茅屋为秋风所破歌
+        *   月夜
+        *   旅夜书怀
+        *   登岳阳楼
+        *   赠花卿
+        *   江畔独步寻花
+        *   客至
+    *   Let's go with "旅夜书怀" (Thoughts Written while Traveling at Night) or "登岳阳楼" (Climbing Yueyang Tower). "登岳阳楼" is very famous and fits the 5-character regulated verse (五律) format nicely.
+    *   Let's use "登岳阳楼" (Climbing Yueyang Tower).
+
+3.  **Retrieve the Poem (登岳阳楼):**
+    *   昔闻洞庭水，今上岳阳楼。
+    *   吴楚东南坼，乾坤日夜浮。
+    *   亲朋无一字，老病有孤舟。
+    *   戎马关山北，凭轩涕泗流。
+
+4.  **Verify Pinyin:**
+    *   Xī wén Dòng tíng shuǐ, jīn shàng Yuè yáng lóu.
+    *   Wú Chǔ dōng nán chè, qián kūn rì yè fú.
+    *   Qīn péng wú yī zì, lǎo bìng yǒu gū zhōu.
+    *   Róng mǎ guān shān běi, píng xuān tì sì liú.
+
+5.  **Draft English Translation:**
+    *   昔闻洞庭水，今上岳阳楼。 -> Long ago I heard of the waters of Dongting, / Today I climb Yueyang Tower.
+    *   吴楚东南坼，乾坤日夜浮。 -> Wu and Chu are split to the southeast, / Heaven and earth float day and night.
+    *   亲朋无一字，老病有孤舟。 -> Family and friends have not a single word for me, / Old and ill, I have only a lone boat.
+    *   戎马关山北，凭轩涕泗流。 -> War horses are in the northern passes, / Leaning on the railing, my tears and mucus flow. (Let's refine "tears and mucus flow" to "tears flow" or "tears stream down" for poetic elegance, though "涕泗" literally means tears and mucus. "Tears stream down" is standard).
+    *   Let's refine:
+        Long ago I heard of Dongting's waters,
+        Today I climb Yueyang Tower.
+        Wu and Chu are split to the southeast,
+        Heaven and earth float day and night.
+        From family and friends, not a single word,
+        Old and ill, I have only a lone boat.
+        War horses plague the northern passes,
+        Leaning on the railing, tears stream down.
+
+6.  **Format Output:**
+    *   Chinese text
+    *   Pinyin
+    *   English translation
+    *   No extra text.
+
+7.  **Final Review:**
+    *   昔闻洞庭水，今上岳阳楼。
+    *   吴楚东南坼，乾坤日夜浮。
+    *   亲朋无一字，老病有孤舟。
+    *   戎马关山北，凭轩涕泗流。
+    *   Pinyin matches.
+    *   English matches.
+    *   No commentary.</think>
+
+昔闻洞庭水，今上岳阳楼。
+吴楚东南坼，乾坤日夜浮。
+亲朋无一字，老病有孤舟。
+戎马关山北，凭轩涕泗流。
+
+Xī wén Dòng tíng shuǐ, jīn shàng Yuè yáng lóu.
+Wú Chǔ dōng nán chè, qián kūn rì yè fú.
+Qīn péng wú yī zì, lǎo bìng yǒu gū zhōu.
+Róng mǎ guān shān běi, píng xuān tì sì liú.
+
+Long ago I heard of the waters of Dongting,
+Today I climb Yueyang Tower.
+Wu and Chu are split to the southeast,
+Heaven and earth float day and night.
+From family and friends, not a single word,
+Old and ill, I have only a lone boat.
+War horses plague the northern passes,
+Leaning on the railing, tears stream down.

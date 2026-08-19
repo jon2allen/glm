@@ -1,0 +1,78 @@
+<think>1.  **Analyze the Request:**
+    *   Target: Poem 5 of Du Fu.
+    *   Format: Chinese original, Pinyin romanization, English translation.
+    *   Constraint: NO exegesis, commentary, or explanation. Output ONLY the poem in three sections.
+
+2.  **Select a Poem:**
+    *   Poem 1: 春望
+    *   Poem 2: 望岳
+    *   Poem 3: 春夜喜雨
+    *   Poem 4: 登高
+    *   Poem 5: Needs to be another famous Du Fu poem. Good candidates: 绝句 (两个黄鹂鸣翠柳), 闻官军收河南河北, 茅屋为秋风所破歌, 月夜, 蜀相.
+    *   Let's go with 《绝句》 (两个黄鹂鸣翠柳) as it's very famous, or 《蜀相》 (丞相祠堂何处寻). Let's use 《蜀相》 to keep the gravitas consistent, or 《月夜》 (今夜鄜州月). Let's do 《绝句·两个黄鹂鸣翠柳》 for variety, or maybe 《客至》. Let's go with 《月夜》.
+    *   Wait, let's use 《蜀相》.
+        丞相祠堂何处寻，锦官城外柏森森。
+        映阶碧草自春色，隔叶黄鹂空好音。
+        三顾频烦天下计，两朝开济老臣心。
+        出师未捷身先死，长使英雄泪满襟。
+    *   Let's check the text and pinyin carefully.
+        丞相祠堂何处寻，锦官城外柏森森。
+        映阶碧草自春色，隔叶黄鹂空好音。
+        三顾频烦天下计，两朝开济老臣心。
+        出师未捷身先死，长使英雄泪满襟。
+
+3.  **Draft the Content:**
+    *   *Chinese:*
+        丞相祠堂何处寻，锦官城外柏森森。
+        映阶碧草自春色，隔叶黄鹂空好音。
+        三顾频烦天下计，两朝开济老臣心。
+        出师未捷身先死，长使英雄泪满襟。
+    *   *Pinyin:*
+        Chéng xiàng cí táng hé chù xún, jǐn guān chéng wài bǎi sēn sēn.
+        Yìng jiē bì cǎo zì chūn sè, gé yè huáng lí kōng hǎo yīn.
+        Sān gù pín fán tiān xià jì, liǎng cháo kāi jì lǎo chén xīn.
+        Chū shī wèi jié shēn xiān sǐ, cháng shǐ yīng xióng lèi mǎn jīn.
+    *   *English Translation:*
+        Where shall I seek the Prime Minister's shrine?
+        Outside Brocade City, the cypress trees are dense and tall.
+        The green grass on the steps reflects the spring colors by itself,
+        Through the leaves, the yellow orioles sing in vain.
+        Three visits sought the grand strategy for the empire,
+        Two dynasties established by the old minister's heart.
+        He led the troops forth but died before achieving victory,
+        Forever causing heroes to soak their collars with tears.
+
+4.  **Review against Constraints:**
+    *   Chinese original? Yes.
+    *   Pinyin? Yes.
+    *   English translation? Yes.
+    *   No exegesis/commentary? Yes.
+    *   Output only the poem in three sections? Yes.
+
+5.  **Final Polish:**
+    *   Ensure formatting matches previous outputs exactly (Chinese block, Pinyin block, English block).
+    *   Check Pinyin tones:
+        Chéng xiàng (丞相) cí táng (祠堂) hé chù (何处) xún (寻), jǐn guān chéng (锦官城) wài (外) bǎi (柏) sēn sēn (森森).
+        Yìng jiē (映阶) bì cǎo (碧草) zì (自) chūn sè (春色), gé yè (隔叶) huáng lí (黄鹂) kōng (空) hǎo yīn (好音).
+        Sān gù (三顾) pín fán (频烦) tiān xià (天下) jì (计), liǎng cháo (两朝) kāi jì (开济) lǎo chén (老臣) xīn (心).
+        Chū shī (出师) wèi jié (未捷) shēn xiān sǐ (身先死), cháng shǐ (长使) yīng xióng (英雄) lèi (泪) mǎn jīn (满襟).
+    *   Looks solid.</think>
+
+丞相祠堂何处寻，锦官城外柏森森。
+映阶碧草自春色，隔叶黄鹂空好音。
+三顾频烦天下计，两朝开济老臣心。
+出师未捷身先死，长使英雄泪满襟。
+
+Chéng xiàng cí táng hé chù xún, jǐn guān chéng wài bǎi sēn sēn.
+Yìng jiē bì cǎo zì chūn sè, gé yè huáng lí kōng hǎo yīn.
+Sān gù pín fán tiān xià jì, liǎng cháo kāi jì lǎo chén xīn.
+Chū shī wèi jié shēn xiān sǐ, cháng shǐ yīng xióng lèi mǎn jīn.
+
+Where shall I seek the Prime Minister's shrine?
+Outside Brocade City, the cypress trees are dense and tall.
+The green grass on the steps reflects the spring colors by itself,
+Through the leaves, the yellow orioles sing in vain.
+Three visits sought the grand strategy for the empire,
+Two dynasties established by the old minister's heart.
+He led the troops forth but died before achieving victory,
+Forever causing heroes to soak their collars with tears.
