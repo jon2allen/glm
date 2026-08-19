@@ -41,6 +41,48 @@ The core C library (`libglm.a`) implements 10 novel algorithmic variants, each t
 
 ---
 
+## Novelty Audit: Existing Prior Art for Each Algorithm
+
+A web search against published implementations and academic literature was conducted for all 10 algorithms. The finding: each is a **recognized, published or textbook variant**, not a genuinely novel contribution. The table below maps each repo algorithm to its prior art and notes where the repo's version is thinner than established references.
+
+| # | Repo algorithm | Prior art status | Reference implementations / literature |
+| :-: | :--- | :--- | :--- |
+| 1 | Block Quicksort | Standard textbook variant | Princeton `QuickBentleyMcIlroy.java` (algs4) uses the same 3-way partitioning + insertion cutoff, plus median-of-3 / Tukey ninther pivot selection this repo omits |
+| 2 | Lazy Fibonacci Heap | Canonical (Fredman-Tarjan 1984) | MIT 6.854 scribe notes and multiple textbook implementations; cascading cuts + mark bits are the defining feature, not a twist |
+| 3 | XOR Linked List | Classic folklore/interview structure | Decades-old trick; generally considered an anti-pattern on modern hardware (breaks cache locality, no type safety) |
+| 4 | Bloom-Cuckoo Filter | Published research (Fan et al. 2014) | `seiflotfy/cuckoofilter`, `panmari/cuckoofilter` on GitHub; cuckoo-hash backing with deletable fingerprints is the standard cuckoo filter design |
+| 5 | Skip B-Tree | Published research | "Skip B-Trees" (Abraham, Aspnes, Yuan, OPODIS 2005) and "B-Skip-List" (arXiv 1005.0662) describe the exact concept |
+| 6 | Wavelet Rank | Standard succinct-structure tool | SDSL (`simongog/sdsl-lite`), `libcds`; wavelet tree with O(log sigma) rank is the textbook definition |
+| 7 | Persistent Treap | Known pattern | `treap` (Dart), `gtreap` (Go), cp-algorithms treap page; path-copying + split/merge is the standard persistent-treap recipe |
+| 8 | MPMC Ring Buffer | Known pattern (Vyukov/Hazard queue) | Widely reimplemented; per-slot sequence numbers + CAS matches the well-known Vyukov bounded MPMC queue |
+| 9 | Rabin-Karp Rolling | Standard double-hash variant | Ubiquitous; two prime moduli (1e9+7 / 1e9+9) with fallback char compare is the textbook double-hash guard |
+| 10 | Union-Find Path Halving | Standard | Tarjan, cp-algorithms, Python `algorithms` lib; path halving + union by rank is the canonical near-inverse-Ackermann DSU |
+
+**Assessment.** The repo's framing ("10 novel variants") overstates novelty. Each is a recognized, published or textbook variant with existing reference implementations:
+
+- **Strongest claim to a twist**: #5 Skip B-Tree is the closest to a real research hybrid, but even it maps directly to published OPODIS 2005 work.
+- **Weakest claim**: #3 XOR Linked List and #8 MPMC Ring Buffer are folklore/interview staples, not research contributions.
+- **Most mature external code**: #1 (Princeton algs4), #4 (two GitHub libs), #6 (SDSL), #9 (ubiquitous) all have battle-tested implementations the repo's versions resemble closely.
+
+---
+
+## Interpreting "Novel"
+
+The generation prompt asked for "10 **novel** variants," but "novel" shifts meaning depending on the bar applied. The readings below, from weakest to strongest, explain the gap between the prompt's intent and the audit above.
+
+| # | Reading of "novel" | Test | Do the 10 pass? |
+| :-: | :--- | :--- | :--- |
+| 1 | **Surface variant** — not the plain version | A recognizable twist on a known algorithm (different partitioning, hybrid of two structures, an optimization flag) | All 10 pass |
+| 2 | **Compositional** — new combination of existing ideas | Two or more known techniques joined in a way not commonly seen together; the *combination* is unusual even if the parts are old | A few aim here (#4, #5); debatable |
+| 3 | **Prior-art test** — not previously published | Nothing in the published literature describes this exact algorithm; a factual claim checked against the record (patent/reviewer bar) | None pass |
+| 4 | **Problem-level** — new problem solved | The algorithm addresses a problem no one had posed, or a constraint no one had optimized for; the *purpose* is original | None pass |
+| 5 | **Result-level** — provably better | A new asymptotic or constant-factor improvement with a proof; the result itself advances the state of the art | None pass |
+| 6 | **Colloquial / marketing** — "interesting" | Just means non-obvious to a beginner; no real test | All 10 pass |
+
+The original prompt most likely intended reading #6 (or #1): "show me 10 algorithms that aren't the most boring version." The README presents the results as if they meet #3. That mismatch is the core finding of this audit — perfectly good *teaching* variants framed as *research* contributions.
+
+---
+
 ## Streaming Telemetry and LLM Benchmarks
 
 The repository includes automated ChatDSL scripts and execution traces designed to benchmark Mistral GLM 5.2 under heavy multi-lingual and constraint-following workloads.
